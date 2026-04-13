@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Friends of the Saints — Catholic Liturgical Year for Families</title>
+  <meta name="description" content="A free, ad-free Catholic family website celebrating the liturgical year with prayers, crafts, recipes, and activities for every season and feast day. Perfect for Catholic kids and families!" />
+  <meta name="keywords" content="Catholic activities for kids, liturgical year calendar family, saint feast day crafts, Catholic family traditions, Advent Lent Easter activities children, Catholic homeschool" />
+  <meta name="author" content="Friends of the Saints" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Friends of the Saints — Catholic Liturgical Year for Families" />
+  <meta property="og:description" content="Celebrate every season and saint with crafts, recipes, prayers, and more. Free for all Catholic families!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://og-image-placeholder.svg" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://friendsofthesaints.org/" />
+
+  <!-- Fonts: Lexend (dyslexia-friendly body) + Playfair Display (headings) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- SKIP LINK (accessibility) -->
+  <a href="#app" class="skip-link">Skip to main content</a>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════════ -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#home" class="logo" id="logo-link" aria-label="Friends of the Saints — Home">
+        <div class="logo-icon" aria-hidden="true">✝</div>
+        <div class="logo-text">
+          <span class="logo-title">Friends of the Saints</span>
+          <span class="logo-sub">Celebrating the Liturgical Year</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home"       class="nav-link" id="nav-home"       data-page="home">🏠 Home</a>
+        <a href="#calendar"   class="nav-link" id="nav-calendar"   data-page="calendar">📅 Calendar</a>
+        <a href="#activities" class="nav-link" id="nav-activities" data-page="activities">🎨 Activities</a>
+        <a href="#saints"     class="nav-link" id="nav-saints"     data-page="saints">⭐ Saints</a>
+        <a href="#parents"    class="nav-link" id="nav-parents"    data-page="parents">👨‍👩‍👧 For Parents</a>
+        <a href="#printables" class="nav-link" id="nav-printables" data-page="printables">🖨️ Printables</a>
+      </nav>
+
+      <!-- Search + Hamburger -->
+      <div class="header-actions">
+        <div class="search-wrap" id="search-wrap">
+          <button class="search-toggle" id="search-toggle" aria-label="Open search" aria-expanded="false" aria-controls="search-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+          <div class="search-box" id="search-box" hidden role="search">
+            <input type="search" id="search-input" placeholder="Search feasts, saints, activities…" aria-label="Search site content" autocomplete="off" />
+            <div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+          </div>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       MOBILE DRAWER NAV
+  ═══════════════════════════════════════════ -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true" role="dialog" aria-label="Navigation menu">
+    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close navigation">✕</button>
+    <nav aria-label="Mobile navigation">
+      <a href="#home"       class="mobile-nav-link" id="mnav-home"       data-page="home">🏠 Home</a>
+      <a href="#calendar"   class="mobile-nav-link" id="mnav-calendar"   data-page="calendar">📅 Calendar</a>
+      <a href="#activities" class="mobile-nav-link" id="mnav-activities" data-page="activities">🎨 Activities</a>
+      <a href="#saints"     class="mobile-nav-link" id="mnav-saints"     data-page="saints">⭐ Saints</a>
+      <a href="#parents"    class="mobile-nav-link" id="mnav-parents"    data-page="parents">👨‍👩‍👧 For Parents</a>
+      <a href="#printables" class="mobile-nav-link" id="mnav-printables" data-page="printables">🖨️ Printables</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <p>Ad-free · Family-friendly · Catholic</p>
+    </div>
+  </div>
+  <div class="mobile-nav-overlay" id="mobile-overlay" tabindex="-1" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SHARED MODAL
+  ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close dialog">✕</button>
+      <div class="modal-content" id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SPA ROOT
+  ═══════════════════════════════════════════ -->
+  <main id="app" role="main" aria-live="polite"></main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-cross" aria-hidden="true">✝</span>
+        <div>
+          <p class="footer-title">Friends of the Saints</p>
+          <p class="footer-tagline"><em>Ad Majorem Dei Gloriam</em></p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home"       class="footer-link">Home</a>
+        <a href="#calendar"   class="footer-link">Calendar</a>
+        <a href="#activities" class="footer-link">Activities</a>
+        <a href="#saints"     class="footer-link">Saints</a>
+        <a href="#parents"    class="footer-link">For Parents</a>
+        <a href="#printables" class="footer-link">Printables</a>
+      </nav>
+
+      <div class="footer-note">
+        <p>🕊️ A free, ad-free resource for Catholic families.</p>
+        <p class="footer-copy">© 2025–2026 Friends of the Saints. Made with ♥ and many prayers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
